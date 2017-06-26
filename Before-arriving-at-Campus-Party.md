@@ -1,0 +1,84 @@
+## Create your GitHub account
+- If you're not a _GitHubber_ yet, please [**sign up for GitHub**](https://github.com/join) (it's free).
+  We're going to use [**GitHub**](https://github.com) and [**GitHub Education**](https://education.github.com) during the course for hosting code and material so as collaborate all together ✨  
+- Thus, provide a **complete profile** 📝, detailing your:
+   - _Name_
+   - _Surname_
+   - _Email_ (can be kept hidden)
+   - _Picture_ (not mandatory, but we appreciate it 😉)
+   - _Bio_ (again not mandatory, but appreciated)
+
+**Make sure the email you provide is active**: GitHub will send you notifications 🔔.
+All these info will help us find you on GitHub even if your _fancy username_ won't give enough hints 😄.
+
+## Join our Course
+Once you have a GitHub account, ask us to **join the team** opening a :memo: at our [**Q&A system**](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues/1) and providing us with your GitHub _username_.
+
+## Prepare your system
+Please, **bring your own laptop** 💻 and install the **Virtual Machine** we prepared for the course.
+
+### Download our Virtual Machine
+We have made available an **Ubuntu 16.04** VM based on **VMWare**.
+
+- Download and install [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html).
+- Download our **VM** from [**Figshare**]().
+- When prompted to choose if the VM has been _moved_ or _copied_, select **copied**.
+- Reserve at least **2048 MB** of memory for the VM.
+- VM's **credentials** are:
+   - _login_: **icub**.
+   - _password_: **icub**.
+- Let's configure [**git**](https://git-scm.com) on your machine. If you have already performed the following steps, you can jump over:
+```sh
+$ git config --global user.name "[firstname lastname]"
+$ git config --global user.email "[valid email]"
+$ git config --global color.pager true
+$ git config --global color.ui auto
+$ git config --global push.default upstream
+```
+
+### Test your installation
+Set your namespace to prevent clash with other campusero when connected to the same network:
+```sh
+$ yarp namespace /your-github-username
+```
+Launch the yarp name server for the first time
+```sh
+$ yarpserver --write
+```
+Open up a new console and run the first check:
+```sh
+$ yarp check
+```
+expecting as final result the string: "***YARP seems okay!***".
+
+Proceed with a more complete demo:
+```sh
+$ git clone https://github.com/vvv-school/tutorial_cartesian-interface.git
+$ cd tutorial_cartesian-interface/smoke-test
+$ ./test.sh
+```
+getting the outcome below :tada:
+
+![animation](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/misc/output.gif)
+
+## Problems?
+Should you experience any problem, don't hesitate to contact us by posting to our 👋 [**Q&A system**](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues/1).
+
+## Gear up
+In view of attending the course, there might be still some time you want to exploit to gear up, especially if you feel you can improve your pace by taking some refresher training.
+
+- [Ubuntu: Master the command line](http://ryanstutorials.net/linuxtutorial/commandline.php).
+- [Tutorial on C++](http://www.cplusplus.com/doc/tutorial).
+- [Guidelines to maintain better code](https://bettercodehub.com).
+- [Learning Git](http://learngitbranching.js.org).
+- [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf).
+- [Interactive Git Cheat Sheet](http://ndpsoftware.com/git-cheatsheet.html).
+- [The complete guide to Git](https://git-scm.com/doc).
+- [Hello World in GitHub](https://guides.github.com/activities/hello-world).
+- [CMake](https://cgold.readthedocs.io/en/latest/overview.html).
+- [Yarp](http://www.yarp.it/tutorials.html).
+- [iCub](http://wiki.icub.org/iCub/main/dox/html/icub_tutorials.html).
+
+#### A.O.B.
+- How to trim (survive) [GitHub notifications](https://help.github.com/articles/managing-notifications) 🔔. Disabling them all is not an option 😏 In short, you can subscribe/unsubscribe to conversations in multiple ways, the most relevant being [per **repository**](https://help.github.com/articles/unwatching-repositories) or [per **issue**](https://help.github.com/articles/unsubscribing-from-conversations).
+- We have also an active community on [![iCub Research](http://ssl.gstatic.com/images/icons/gplus-32.png)](https://plus.google.com/u/0/communities/116897884020660435466?prsrc=3) you might want to subscribe to 😛.
