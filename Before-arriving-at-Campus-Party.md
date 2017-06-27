@@ -12,9 +12,9 @@
 All these info will help us find you on GitHub even if your _fancy username_ won't give enough hints 😄.
 
 ## Join our Course
-Once you have a GitHub account, ask us to **join the team** opening a :memo: at our [**Q&A system**](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues/1) and providing us with your GitHub _username_.
+Once you have a GitHub account, ask us to **join the team** opening a :memo: at our [**Q&A** system](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues/1) and providing us with your GitHub _username_.
 
-Furthermore, make sure that you are also registered on our [Slack channel](https://easy-peasy-robotics.slack.com).
+Furthermore, make sure that you are also registered on our [**Slack** channel](https://easy-peasy-robotics.slack.com).
 
 ## Prepare your system
 Please, **bring your own laptop** 💻 and install the **Virtual Machine** we prepared for the course.
@@ -64,7 +64,7 @@ getting the outcome below :tada:
 ![animation](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/misc/output.gif)
 
 ## Problems?
-Should you experience any problem, don't hesitate to contact us by posting to our 👋 [**Q&A system**](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues/1).
+Should you experience any problem, don't hesitate to contact us by posting to our 👋 [**Q&A** system](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues/1).
 
 ## Gear up
 In view of attending the course, there might be still some time you want to exploit to gear up, especially if you feel you can improve your pace by taking some refresher training.
