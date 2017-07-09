@@ -27,16 +27,12 @@ In particular, they will start the activities by [adding their members to the te
 
 ## Teams
 
-- :blue_book: :busts_in_silhouette: [**@vvv-school/vvv17-team-blue**](https://github.com/orgs/vvv-school/teams/vvv17-team-blue)
-- :green_book: :busts_in_silhouette: [**@vvv-school/vvv17-team-green**](https://github.com/orgs/vvv-school/teams/vvv17-team-green)
-- :orange_book: :busts_in_silhouette: [**@vvv-school/vvv17-team-orange**](https://github.com/orgs/vvv-school/teams/vvv17-team-orange)
+- :busts_in_silhouette: [**@easy-peasy-robotics/cpi17-team-xxx**](https://github.com/orgs/easy-peasy-robotics/teams/cpi17-team-xxx)
 
 ## Repositories
 
 Each team has _write access_ to its own **private** repository :lock: (no way to steal competitors' technology then :smirk:):
-- :blue_book: :computer: [**vvv-school/vvv17-demo-team-blue**](https://github.com/vvv-school/vvv17-demo-team-blue)
-- :green_book: :computer: [**vvv-school/vvv17-demo-team-green**](https://github.com/vvv-school/vvv17-demo-team-green)
-- :orange_book: :computer: [**vvv-school/vvv17-demo-team-orange**](https://github.com/vvv-school/vvv17-demo-team-orange)
+- :computer: [**easy-peasy-robotics/cpi17-demo-team-xxx**](https://github.com/easy-peasy-robotics/cpi17-demo-team-xxx)
 
 :warning: Please, use your team repository to collect the whole amount of work you are going to produce in terms of: _code_, _documentation_, _issues_, _wiki_, _diagrams_, _discussions_, _website front-end_...
 
