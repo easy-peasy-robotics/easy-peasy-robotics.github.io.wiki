@@ -20,12 +20,12 @@ In particular, they will start the activities by [adding their members to the te
 - :construction_worker: They have to **coordinate the team tasks** with the help of their assistants.
 - :chart_with_upwards_trend: They have to **present the demo** at the end of the second day, with a brief talk, on behalf of the team.
 
-## Teams
-- :busts_in_silhouette: [**@easy-peasy-robotics/cpi17-team-xxx**](https://github.com/orgs/easy-peasy-robotics/teams/cpi17-team-xxx)
-
-## Repositories
+## Teams & Repositories
 Each team has _write access_ to its own **private** repository :lock: (no way to steal competitors' technology then :smirk:):
-- :computer: [**easy-peasy-robotics/cpi17-demo-team-xxx**](https://github.com/easy-peasy-robotics/cpi17-demo-team-xxx)
+
+| :busts_in_silhouette: Teams | :computer: Repos |
+| :---: | :---: |
+| [**@easy-peasy-robotics/cpi17-team-xxx**](https://github.com/orgs/easy-peasy-robotics/teams/cpi17-team-xxx) | [**easy-peasy-robotics/cpi17-demo-team-xxx**](https://github.com/easy-peasy-robotics/cpi17-demo-team-xxx) |
 
 :warning: Please, use your team repository to collect the whole amount of work you are going to produce in terms of _code_, _documentation_, _issues_, _wiki_, _diagrams_, _discussions_, _website front-end_...
 
