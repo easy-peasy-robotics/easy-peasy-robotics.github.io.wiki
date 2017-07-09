@@ -39,7 +39,7 @@ $ git config --global push.default upstream
 ```
 
 ### Test your installation
-Set your namespace to prevent clash with other campusero when connected to the same network:
+Set your namespace to prevent clash with other campuseros when connected to the same network:
 ```sh
 $ yarp namespace /your-github-username
 ```
