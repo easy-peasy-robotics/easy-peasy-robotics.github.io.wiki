@@ -1,6 +1,6 @@
-Dear [**@vvv-school/vvv17-students**](https://github.com/orgs/vvv-school/teams/vvv17-students), after several days of hard work :muscle: you reached the final frontier :boom::star2:
+Dear [**@easy-peasy-robotics/cpi17-campuseros**](https://github.com/orgs/easy-peasy-robotics/teams/cpi17-campuseros), after one day of hard work :muscle: you reached the final frontier :boom::star2:
 
-As a final task, we would like you to develop a **complete demo to run on the robot** that requires to reuse all the components you have studied at the VVV17 school, regarding **Kinematics**, **Dynamics**, **Computer Vision** and/or **Event Based Vision**, **Machine Learning**.
+As a final task, we would like you to develop a **complete demo to run on the robot** that requires reusing all the components you have studied at the VVV17 school, regarding **Kinematics**, **Dynamics**, **Computer Vision** and/or **Event Based Vision**, **Machine Learning**.
 
 You will be working in **3 teams** that will compete to win the first prize for the most awesome and effective demo. **You are free to choose what your demo will be about**, but we give you below an **example** you might want to consider. Bear in mind that you need to achieve a **trade-off design** between your _great ideas_ and the _limited time_ you have.
 
@@ -15,7 +15,7 @@ The demo shall showcase the following capabilities:
 - As a response to the gestures, the robot is required to **utter two distinct sentences** using [iSpeak](http://robotology.github.io/speech/doxygen/doc/html/group__iSpeak.html) and/or **produce two distinct head movements**. 
 
 ## Team Leaders
-Teams have to propose one of their members as **Team leader**.
+Teams have to appoint one of their members as **Team leader**.
 - :sparkles: Team leaders are also _GitHub team maintainers_ with these [**permissions**](https://help.github.com/articles/giving-team-maintainer-permissions-to-an-organization-member).
 In particular, they will start the activities by [adding their members to the team](https://help.github.com/articles/adding-organization-members-to-a-team).
 - :construction_worker: They have to **coordinate the team tasks** with the help of their assistants.
