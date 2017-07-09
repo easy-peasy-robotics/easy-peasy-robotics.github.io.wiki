@@ -7,7 +7,6 @@ You will be working in **teams of up to 5 members** that will compete to win the
 :video_game: Let's start the competition :video_game:
 
 ## Demo Requirements
-
 The demo shall showcase the following capabilities:
 - The robot **perceives the hand of the human partner** using the stereo disparity provided by [SFM](http://robotology.github.io/stereo-vision/doxygen/doc/html/group__SFM.html).
 - The robot **performs continuous tracking** while the hand moves in the space, possibly verging correctly toward the target (binocular tracking).
@@ -22,11 +21,9 @@ In particular, they will start the activities by [adding their members to the te
 - :chart_with_upwards_trend: They have to **present the demo** at the end of the second day, with a brief talk, on behalf of the team.
 
 ## Teams
-
 - :busts_in_silhouette: [**@easy-peasy-robotics/cpi17-team-xxx**](https://github.com/orgs/easy-peasy-robotics/teams/cpi17-team-xxx)
 
 ## Repositories
-
 Each team has _write access_ to its own **private** repository :lock: (no way to steal competitors' technology then :smirk:):
 - :computer: [**easy-peasy-robotics/cpi17-demo-team-xxx**](https://github.com/easy-peasy-robotics/cpi17-demo-team-xxx)
 
@@ -34,8 +31,10 @@ Each team has _write access_ to its own **private** repository :lock: (no way to
 
 At the end of the contest, the repositories will be made public 🔓:globe_with_meridians:
 
-## Evaluation Criteria
+## Repositories
+We made available a [**calendar**]() where teams can book time slots to test their code on the real 🤖
 
+## Evaluation Criteria
 In descending priority order:
 
 1. How **the 🤖 behaves** (e.g. efficiency, stability, robustness) on the whole in response to [**@easy-peasy-robotics/cpi17-mentors**](https://github.com/orgs/easy-peasy-robotics/teams/cpi17-mentors)' inputs.
