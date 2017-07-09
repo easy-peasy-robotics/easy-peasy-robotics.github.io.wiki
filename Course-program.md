@@ -24,7 +24,9 @@ In this lesson, you will learn how to make code snippets run as threads that exc
 | 10:30 — 12:00 | [`assignment`]() |
 
 ### Basic PID Control
+**Controlling the motors** in different modalities is a necessary part to let our robot undertake the correct **action** in response to the cues received from the world. Among all the huge number of control tools engineers have, the **PID controller** is undoubtedly one of the **simplest** and at the same time **most effective** solution. Further, the PID is so **ubiquitous** in our life (it can control practically everything) that knowing how it works will turn out certainly to be a **resource** you will be happy to own.   
 
+In this lesson, you will learn how to control the robotic head with velocity commands to make the iCub gaze at different points in the space moving its articulated neck and eyes systems. 
 
 | | |
 | :---: | :---: | 
@@ -41,3 +43,4 @@ In this lesson, you will learn how to make code snippets run as threads that exc
 ## Day 2
 
 :busts_in_silhouette: [Team contest](Team-contest) as final assignment on the 🤖
+09:00 — 19:00 Non stop 😉 
