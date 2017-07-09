@@ -23,9 +23,9 @@ Through hands-on sessions, you will learn how to make code snippets run as threa
 
 | | |
 | :---: | :---: | 
-| 09:15 — 10:30 | [`slides`]() undisclosed |
-| | [`tutorial`]() undisclosed |
-| 10:30 — 12:00 | [`assignment`]() undisclosed |
+| 09:15 — 10:30 | [`slides`]() _undisclosed_ |
+| | [`tutorial`]() _undisclosed_ |
+| 10:30 — 12:00 | [`assignment`]() _undisclosed_ |
 
 ### Basic PID Control
 **Controlling the motors** in different modalities is a necessary part to let our robot undertake the correct **action** in response to the cues received from the world. Among all the huge number of control tools engineers have, the **PID controller** is undoubtedly one of the **simplest** and at the same time **most effective** solution. Further, the PID is so **ubiquitous** in our life — it can control practically everything, up to a given extent 😏 — that knowing how it works will certainly turn out to be a **resource** you will be happy to own.   
@@ -34,9 +34,9 @@ In this lesson plus hands-on, you will learn how to control the robotic head wit
 
 | | |
 | :---: | :---: | 
-| 12:00 — 13:00 | [`slides`]() undisclosed |
+| 12:00 — 13:00 | [`slides`]() _undisclosed_ |
 | 13:00 — 14:00 | Lunch break |
-| 14:00 — 16:00 | [`assignment`]() undisclosed |
+| 14:00 — 16:00 | [`assignment`]() _undisclosed_ |
 
 ### Basic Computer Vision
 Given you now know how to cope with the **action**, **perception** kicks in as the other side of the story. Therefore, to close the loop with the action, robots need to sense the world and gauge a large amount of information acquired from the surrounding.
@@ -47,9 +47,9 @@ Additionally, we will briefly explain **image recognition** using traditional co
 
 | | |
 | :---: | :---: | 
-| 16:00 — 17:30 | [`slides`]() undisclosed |
-| | [`tutorial`]() undisclosed |
-| 17:30 — 19:00 | [`assignment`]() undisclosed |
+| 16:00 — 17:30 | [`slides`]() _undisclosed_ |
+| | [`tutorial`]() _undisclosed_ |
+| 17:30 — 19:00 | [`assignment`]() _undisclosed_ |
 
 ## Day 2
 
