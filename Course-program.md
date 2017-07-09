@@ -17,7 +17,7 @@ The course is organized in **two consecutive days**.
 | 09:00 — 09:15 | |
 
 ### Basics on YARP middleware
-[YARP](http://www.yarp.it/index.html) is a sort of **operating system for robotics** that has been designed to facilitate a number of activities we have to deal with while developing the software that controls our robots. In particular, YARP is very good at mastering **data transmission** in a distributed system, abstracting the **software API** from the hardware details for a wide variety of device drivers, building **complex architectures** that regulate the high-level robot behaviors as a collection of simpler blocks.
+[YARP](http://www.yarp.it/index.html) is a sort of **operating system for robotics** that has been designed to facilitate a number of activities we have to deal with while developing the software that controls our robots. In particular, YARP is very good at mastering **data transmission** in a distributed system, abstracting the **software API** from the hardware details, and building **complex architectures** that regulate the high-level robot behaviors as a collection of simpler blocks.
 
 Through hands-on sessions, you will learn how to make code snippets run as threads that exchange pieces of information with another program or even the robot. Then, you will also see how to command a robot motor in a very simple manner.
 
@@ -38,7 +38,7 @@ In this lesson plus hands-on, you will learn how to control the robotic head wit
 | 14:00 — 16:00 | [`assignment`]() |
 
 ### Basic Computer Vision
-Given you now know how to cope with the **action**, **perception** kicks in as the other side of the story. Therefore, to close the loop with the action, robots need to sense the world and gauge the vast amount of information they can acquire from the surrounding.
+Given you now know how to cope with the **action**, **perception** kicks in as the other side of the story. Therefore, to close the loop with the action, robots need to sense the world and gauge a large amount of information acquired from the surrounding.
 
 In our settings, this means that you will learn how to analyze the content of the images received from the two cameras mounted in the eye bulbs. You will do so in terms of different **cues** (e.g. colors, shape, disparity...) and to perform some relevant **processing** (e.g. segmentation).
 
