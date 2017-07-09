@@ -12,9 +12,9 @@
 All these info will help us find you on GitHub even if your _fancy username_ won't give enough hints 😄.
 
 ## Join our Course
-Once you have a GitHub account, ask us to **join the team** opening a :memo: at our [**Q&A** system](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues/1) and providing us with your GitHub _username_.
+Once you have a GitHub account, ask us to **join the team** opening a ticket :memo: at our [**Q&A** system](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues/1) and providing us with your GitHub _username_.
 
-Furthermore, make sure that you are also registered on our [**Slack** channel](https://easy-peasy-robotics.slack.com).
+Furthermore, make sure that you are also registered on our [**Slack** channel](https://easy-peasy-robotics.slack.com) where we can chat together.
 
 ## Prepare your system
 Please, **bring your own laptop** 💻 and install the **Virtual Machine** we prepared for the course.
