@@ -2,36 +2,42 @@
 
 The course is organized in **two consecutive days**.
 
-- During the **first day**, we are going to provide you with some basic elements on three different fields that are prominent in robotics:
+- During the **first day**, we will provide you with some basic elements on three different fields that are prominent in robotics:
   1. the use of the **YARP middleware** that allows for an easy plumbing of the information on a distributed system;
   1. a very basic overview of the **PID control** that will enable the robot to move its head in a meaningful way;
   1. a quick introductory course on **Computer Vision** to give you the tools for processing images acquired from the cameras to let the robot respond to external stimuli.
-- The **second day**, instead, we are going to challenge you to realize in practice the lessons learned in the frame of a **team contest**.
+- In the **second day**, instead, we will challenge you to realize in practice the lessons learned in the frame of a **team contest**.
 
 ## Day 1
 
->### Welcome
-> 09:00 — 09:15
+### Welcome
+09:00 — 09:15
 
->### Basics on YARP middleware
-> | | |
-> | :---: | :---: | 
-> | 09:15 — 10:30 | [`slides`]() |
-> | 10:30 — 12:00 | [`assignment`]() |
+### Basics on YARP middleware
+[YARP](http://www.yarp.it/index.html) is a sort of **operating system for robotics** that has been designed to facilitate a number of activities we have to deal with while developing the software that controls our robots. In particular, YARP is very good at mastering **data transmission** in a distributed system, abstracting the **software API** from the hardware details for a wide variety of device drivers, building **complex architectures** regulating the high-level robot behaviors as a collection of simpler blocks.
 
->### Basic PID Control
-> | | |
-> | :---: | :---: | 
-> | 12:00 — 13:00 | [`slides`]() |
-> | 13:00 — 14:00 | Lunch break |
-> | 14:00 — 16:00 | [`assignment`]() |
+In this lesson, you will learn how to make code snippets run as threads that exchange pieces of information with another program or even the robot. Then, you will also see how to command a robot motor in a very simple manner.
 
->### Basic Computer Vision
-> | | |
-> | :---: | :---: | 
-> | 16:00 — 17:30 | [`slides`]() |
-> | 17:30 — 19:00 | [`assignment`]() |
+| | |
+| :---: | :---: | 
+| 09:15 — 10:30 | [`slides`]() |
+| 10:30 — 12:00 | [`assignment`]() |
+
+### Basic PID Control
+
+
+| | |
+| :---: | :---: | 
+| 12:00 — 13:00 | [`slides`]() |
+| 13:00 — 14:00 | Lunch break |
+| 14:00 — 16:00 | [`assignment`]() |
+
+### Basic Computer Vision
+| | |
+| :---: | :---: | 
+| 16:00 — 17:30 | [`slides`]() |
+| 17:30 — 19:00 | [`assignment`]() |
 
 ## Day 2
 
->- :busts_in_silhouette: [Team contest](Team-contest) as final assignment on the 🤖
+:busts_in_silhouette: [Team contest](Team-contest) as final assignment on the 🤖
