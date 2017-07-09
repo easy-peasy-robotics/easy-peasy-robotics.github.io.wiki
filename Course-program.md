@@ -40,7 +40,7 @@ In this lesson plus hands-on, you will learn how to control the robotic head wit
 ### Basic Computer Vision
 Given you now know how to cope with the **action**, **perception** kicks in as the other side of the story. Therefore, to close the loop with the action, robots need to sense the world and gauge the vast amount of information they can acquire from the surrounding.
 
-In our settings, this means that you will learn how to analyze the content of the images the robot receives from the two cameras mounted in the eye bulbs in terms of different **cues** (e.g. colors, contours, shape, disparity...) to so some relevant processing.
+In our settings, this means that you will learn how to analyze the content of the images received from the two cameras mounted in the eye bulbs. You will do so in terms of different **cues** (e.g. colors, shape, disparity...) and to perform some relevant **processing** (e.g. segmentation).
 
 Additionally, we will briefly explain **image recognition** using traditional computer vision techniques. Although they have been quickly superseded by Deep-Learning based methods, traditional approaches still power many applications. Many of these algorithms are also available in computer vision libraries like **OpenCV** and work very well out of the box.
 
