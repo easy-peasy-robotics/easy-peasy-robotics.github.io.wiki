@@ -1,12 +1,12 @@
 Dear [**@easy-peasy-robotics/cpi17-campuseros**](https://github.com/orgs/easy-peasy-robotics/teams/cpi17-campuseros), after one day of hard work :muscle: you reached the final frontier :boom::star2:
 
-As a final task, we would like you to develop a **complete demo to run on the robot** that requires reusing all the components you have studied at the VVV17 school, regarding **Kinematics**, **Dynamics**, **Computer Vision** and/or **Event Based Vision**, **Machine Learning**.
+As a final task, we would like you to develop a **complete demo to run on the robot** that requires reusing all the components you have studied during this intensive crash course, regarding **YARP**, **PID Control**, **Computer Vision**.
 
-You will be working in **3 teams** that will compete to win the first prize for the most awesome and effective demo. **You are free to choose what your demo will be about**, but we give you below an **example** you might want to consider. Bear in mind that you need to achieve a **trade-off design** between your _great ideas_ and the _limited time_ you have.
+You will be working in **teams of up to 5 members** that will compete to win the first prize for the most awesome and effective demo.
 
 :video_game: Let's start the competition :video_game:
 
-## Demo
+## Demo Requirements
 
 The demo shall showcase the following capabilities:
 - The robot **perceives the hand of the human partner** using the stereo disparity provided by [SFM](http://robotology.github.io/stereo-vision/doxygen/doc/html/group__SFM.html).
@@ -30,7 +30,7 @@ In particular, they will start the activities by [adding their members to the te
 Each team has _write access_ to its own **private** repository :lock: (no way to steal competitors' technology then :smirk:):
 - :computer: [**easy-peasy-robotics/cpi17-demo-team-xxx**](https://github.com/easy-peasy-robotics/cpi17-demo-team-xxx)
 
-:warning: Please, use your team repository to collect the whole amount of work you are going to produce in terms of: _code_, _documentation_, _issues_, _wiki_, _diagrams_, _discussions_, _website front-end_...
+:warning: Please, use your team repository to collect the whole amount of work you are going to produce in terms of _code_, _documentation_, _issues_, _wiki_, _diagrams_, _discussions_, _website front-end_...
 
 At the end of the contest, the repositories will be made public 🔓:globe_with_meridians:
 
