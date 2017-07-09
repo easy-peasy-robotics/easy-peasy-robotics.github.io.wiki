@@ -6,24 +6,20 @@ You will be working in **3 teams** that will compete to win the first prize for 
 
 :video_game: Let's start the competition :video_game:
 
-## Example of Demo
+## Demo
 
-A possible demo could showcase the following capabilities:
-- The robot **perceives an object** using stereo-disparity and/or neuromorphic cameras and **track it** using the gaze controller.
-- The **trajectory in the 3D space** of the tracked object **is learned on the fly** and used to **predict a suitable position** ahead in time.
-- Then, the robot uses such an information to **move its hand** towards the predicted location.
-- If, while moving, an **unforeseen contact with the environment** is detected relying on force estimation, then the robot will react safely undertaking proper countermeasures (e.g. just stop and go back home).
+The demo shall showcase the following capabilities:
+- The robot **perceives the hand of the human partner** using the stereo disparity provided by [SFM](http://robotology.github.io/stereo-vision/doxygen/doc/html/group__SFM.html).
+- The robot **performs continuous tracking** while the hand moves in the space, possibly verging correctly toward the target (binocular tracking).
+- When the hand is stationary and within a given distance, the robot **recognizes two specific gestures" performed by the hand.
+- As a response to the gestures, the robot is required to **utter two distinct sentences** using [iSpeak](http://robotology.github.io/speech/doxygen/doc/html/group__iSpeak.html) and/or **produce two distinct head movements**. 
 
 ## Team Leaders
-
-- :wolf::bear::tiger: Three team leaders will be identified resorting to the [**final ranking**](../blob/master/final-gradebook.md). With more than three possible candidates, we will proceed with **drawing**.
-- :point_right: The team leaders have to **choose the color :blue_book::green_book::orange_book: and the members :busts_in_silhouette:** of their team. The selection will take place according to the ranking and/or the drawing order, _one member per team at time_.
+Teams have to propose one of their members as **Team leader**.
 - :sparkles: Team leaders are also _GitHub team maintainers_ with these [**permissions**](https://help.github.com/articles/giving-team-maintainer-permissions-to-an-organization-member).
 In particular, they will start the activities by [adding their members to the team](https://help.github.com/articles/adding-organization-members-to-a-team).
 - :construction_worker: They have to **coordinate the team tasks** with the help of their assistants.
-- :chart_with_upwards_trend: They have to **present the final demo** the last day, with a brief talk, on behalf of the team.
-
-:warning: Don't worry, leaders can delegate these activities to other team members :wink:
+- :chart_with_upwards_trend: They have to **present the demo** at the end of the second day, with a brief talk, on behalf of the team.
 
 ## Teams
 
