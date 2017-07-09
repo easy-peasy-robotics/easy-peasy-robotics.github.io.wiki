@@ -9,5 +9,5 @@
 - 🤖 [**Booking the robot head**]()
 ### Team contest
 - :busts_in_silhouette: [**Team contest**](Team-contest)
-### Other
+### AOB
 - 😜 [**"Fun" zone**](Fun-zone)
