@@ -42,7 +42,7 @@ Given you now know how to cope with the **action**, **perception** kicks in as t
 
 In our settings, this means that you will learn how to analyze the content of the images the robot receives from the two cameras mounted in the eye bulbs in terms of different **cues** (e.g. colors, contours, shape, disparity...) to so some relevant processing.
 
-Also, we will briefly explain **image recognition** using traditional computer vision techniques. Although they have been quickly superseded by Deep-Learning based approaches, traditional computer vision approaches still power many applications. Many of these algorithms are also available in computer vision libraries like OpenCV and work very well out of the box.
+Also, we will briefly explain **image recognition** using traditional computer vision techniques. Although they have been quickly superseded by Deep-Learning based methods, traditional computer vision approaches still power many applications. Many of these algorithms are also available in computer vision libraries like **OpenCV** and work very well out of the box.
 
 | | |
 | :---: | :---: | 
