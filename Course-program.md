@@ -1,4 +1,4 @@
-# Course Program
+# Course program
 
 The course is organized in **two consecutive days**.
 
