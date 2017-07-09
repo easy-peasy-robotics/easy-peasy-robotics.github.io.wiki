@@ -17,7 +17,7 @@ The course is organized in **two consecutive days**.
 | 09:00 — 09:15 | |
 
 ### Basics on YARP middleware
-[YARP](http://www.yarp.it/index.html) is a sort of **operating system for robotics** that has been designed to facilitate a number of activities we have to deal with while developing the software that controls our robots. In particular, YARP is very good at mastering **data transmission** in a distributed system, abstracting the **software API** from the hardware details for a wide variety of device drivers, building **complex architectures** regulating the high-level robot behaviors as a collection of simpler blocks.
+[YARP](http://www.yarp.it/index.html) is a sort of **operating system for robotics** that has been designed to facilitate a number of activities we have to deal with while developing the software that controls our robots. In particular, YARP is very good at mastering **data transmission** in a distributed system, abstracting the **software API** from the hardware details for a wide variety of device drivers, building **complex architectures** that regulate the high-level robot behaviors as a collection of simpler blocks.
 
 Through hands-on sessions, you will learn how to make code snippets run as threads that exchange pieces of information with another program or even the robot. Then, you will also see how to command a robot motor in a very simple manner.
 
