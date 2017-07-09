@@ -16,7 +16,7 @@ The course is organized in **two consecutive days**.
 ### Basics on YARP middleware
 [YARP](http://www.yarp.it/index.html) is a sort of **operating system for robotics** that has been designed to facilitate a number of activities we have to deal with while developing the software that controls our robots. In particular, YARP is very good at mastering **data transmission** in a distributed system, abstracting the **software API** from the hardware details for a wide variety of device drivers, building **complex architectures** regulating the high-level robot behaviors as a collection of simpler blocks.
 
-In this lesson, you will learn how to make code snippets run as threads that exchange pieces of information with another program or even the robot. Then, you will also see how to command a robot motor in a very simple manner.
+Through hands-on sessions, you will learn how to make code snippets run as threads that exchange pieces of information with another program or even the robot. Then, you will also see how to command a robot motor in a very simple manner.
 
 | | |
 | :---: | :---: | 
@@ -24,9 +24,9 @@ In this lesson, you will learn how to make code snippets run as threads that exc
 | 10:30 — 12:00 | [`assignment`]() |
 
 ### Basic PID Control
-**Controlling the motors** in different modalities is a necessary part to let our robot undertake the correct **action** in response to the cues received from the world. Among all the huge number of control tools engineers have, the **PID controller** is undoubtedly one of the **simplest** and at the same time **most effective** solution. Further, the PID is so **ubiquitous** in our life (it can control practically everything) that knowing how it works will turn out certainly to be a **resource** you will be happy to own.   
+**Controlling the motors** in different modalities is a necessary part to let our robot undertake the correct **action** in response to the cues received from the world. Among all the huge number of control tools engineers have, the **PID controller** is undoubtedly one of the **simplest** and at the same time **most effective** solution. Further, the PID is so **ubiquitous** in our life — it can control practically everything, up to a given extent 😏 — that knowing how it works will certainly turn out to be a **resource** you will be happy to own.   
 
-In this lesson, you will learn how to control the robotic head with velocity commands to make the iCub gaze at different points in the space moving its articulated neck and eyes systems. 
+In this lesson plus hands-on, you will learn how to control the robotic head with velocity commands to make the iCub gaze at different points in the space moving its articulated neck and eyes systems. 
 
 | | |
 | :---: | :---: | 
@@ -35,6 +35,12 @@ In this lesson, you will learn how to control the robotic head with velocity com
 | 14:00 — 16:00 | [`assignment`]() |
 
 ### Basic Computer Vision
+Given you now know how to cope with the **action**, **perception** kicks in as the other side of the story. Therefore, to close the loop with the action, robots need to sense the world and gauge the vast amount of information they can acquire from the surrounding.
+
+In our settings, this means that you will learn how to analyze the content of the images the robot receives from the two cameras mounted in the eye bulbs in terms of different cues: **colors, contours, shape, disparity**... 
+
+Also, we will briefly explain **image recognition** using traditional computer vision techniques. Although they have been quickly superseded by Deep-Learning based approaches, traditional computer vision approaches still power many applications. Many of these algorithms are also available in computer vision libraries like OpenCV and work very well out of the box.
+
 | | |
 | :---: | :---: | 
 | 16:00 — 17:30 | [`slides`]() |
