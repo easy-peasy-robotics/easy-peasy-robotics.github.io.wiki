@@ -3,7 +3,7 @@
 The course is organized in **two consecutive days**.
 
 - During the **first day**, we will provide you with some basic elements on three different fields that are prominent in robotics:
-  1. the use of the **YARP middleware** that allows for an easy plumbing of the information on a distributed system;
+  1. the use of a **middleware** that allows for an easy plumbing of the information on a distributed system;
   1. a very basic overview of the **PID control** that will enable the robot to move its head in a meaningful way;
   1. a quick introductory course on **Computer Vision** to give you the tools for processing images acquired from the cameras to let the robot respond to external stimuli.
 - In the **second day**, instead, we will challenge you to realize in practice the lessons learned in the frame of a **team contest**.
