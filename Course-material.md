@@ -1,17 +1,24 @@
 # Slides & Hands-on
 
+The course is organized in two consecutive days. During the first day, we are going to provide you with some basic elements 
+
 ## Day 1
 
+>### Introduction
+> 09:00 — 09:15
+
 >### YARP
->- [`bla-bla 1`]()
->- [`assignment`]()
+> | | |
+> | :---: | :---: | 
+> | [`sides`]() | |
+> | [`assignment`]() | |
 
 >### Control
->- [`bla-bla 1`]()
->- [`assignment_control-pid`](https://github.com/vvv-school/assignment_control-pid)
+>- [`sides`]()
+>- [`assignment`]()
 
 >### Computer Vision
->- [`bla-bla 1`]()
+>- [`sides`]()
 >- [`assignment`]()
 
 ## Day 2
