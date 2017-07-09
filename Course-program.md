@@ -49,4 +49,5 @@ Also, we will briefly explain **image recognition** using traditional computer v
 ## Day 2
 
 :busts_in_silhouette: [Team contest](Team-contest) as final assignment on the 🤖
+
 09:00 — 19:00 Non stop 😉 
