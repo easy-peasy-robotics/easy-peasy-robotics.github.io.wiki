@@ -46,7 +46,6 @@ At the end of the contest, the repositories will be made public 🔓:globe_with_
 
 In descending priority order:
 
-1. **How many topics** (i.e. Kinematics, Dynamics...) your team has addressed.
-1. How **the 🤖 behaves** (e.g. efficiency, stability, robustness) on the whole in response to [**@vvv-school/vvv17-teachers**](https://github.com/orgs/vvv-school/teams/vvv17-teachers)' inputs.
+1. How **the 🤖 behaves** (e.g. efficiency, stability, robustness) on the whole in response to [**@easy-peasy-robotics/cpi17-mentors**](https://github.com/orgs/easy-peasy-robotics/teams/cpi17-mentors)' inputs.
 1. How the repository is organized in terms of **code** and **documentation**.
-1. Possibly, [**@vvv-school/vvv17-teachers**](https://github.com/orgs/vvv-school/teams/vvv17-teachers) will [**review your team's code**](https://help.github.com/articles/about-pull-request-reviews).
+1. Possibly, [**@easy-peasy-robotics/cpi17-mentors**](https://github.com/orgs/easy-peasy-robotics/teams/cpi17-mentors) will [**review your team's code**](https://help.github.com/articles/about-pull-request-reviews).
