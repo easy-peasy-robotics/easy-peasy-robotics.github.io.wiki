@@ -11,7 +11,10 @@ The course is organized in **two consecutive days**.
 ## Day 1
 
 ### Welcome
-09:00 — 09:15
+
+| | |
+| :---: | :---: | 
+| 09:00 — 09:15 | |
 
 ### Basics on YARP middleware
 [YARP](http://www.yarp.it/index.html) is a sort of **operating system for robotics** that has been designed to facilitate a number of activities we have to deal with while developing the software that controls our robots. In particular, YARP is very good at mastering **data transmission** in a distributed system, abstracting the **software API** from the hardware details for a wide variety of device drivers, building **complex architectures** regulating the high-level robot behaviors as a collection of simpler blocks.
@@ -50,4 +53,6 @@ Also, we will briefly explain **image recognition** using traditional computer v
 
 :busts_in_silhouette: [Team contest](Team-contest) as final assignment on the 🤖
 
-09:00 — 19:00 Non stop 😉 
+| | |
+| :---: | :---: | 
+| 09:00 — 19:00 | Non stop 😉 |
