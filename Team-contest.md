@@ -32,7 +32,7 @@ Each team has _write access_ to its own **private** repository :lock: (no way to
 At the end of the contest, the repositories will be made public 🔓:globe_with_meridians:
 
 ## Booking system
-We made available a [**calendar**]() where teams can book time slots to test their code on the real 🤖
+We made available a [**calendar**]() where teams can book time slots to test their code on the 🤖
 
 ## Evaluation Criteria
 In descending priority order:
