@@ -14,18 +14,28 @@ All these info will help us find you on GitHub even if your _fancy username_ won
 ## Join our Course
 Once you have a GitHub account, ask us to **join the team** opening a ticket :memo: at our [**Q&A** system](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues/1).
 
-Furthermore, make sure that you are also registered on our [**Slack** channel](https://easy-peasy-robotics.slack.com) where we can chat together 🗣
+Furthermore, make sure that you are also registered on our [**Slack** channel](https://easy-peasy-robotics.slack.com) where we can chat together.
 
 ## Prepare your system
 Please, **bring your own laptop** 💻 and install the **Virtual Machine** we prepared for the course.
 
 ### Download our Virtual Machine
-We have made available an **Ubuntu 16.04** VM based on **VMWare**.
+We have made available an **Ubuntu 16.04** VM 💾.
 
-- Download and install [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html).
-- Download our **VM** from [**Figshare**]().
-- When prompted to choose if the VM has been _moved_ or _copied_, select **copied**.
+- Download and install
+  - [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html)
+  - [**VirtualBox**](https://www.virtualbox.org/)
+- Download our **VM** from [**Figshare**](https://figshare.com/s/c6e2c6e7a2d1e3206309).
+- Import the VM with either
+  - **VMWare Player**, during import process
+    - you may be asked to _relax_ some constraints on the _OVA/OVF_ format, click **retry**
+    - you may be asked to install _VMWare Tools_, click **yes**
+    - once installed, you may need to adjust the VM screen resolution;
+  - **VirtualBox**, during import process
+    - you may be asked to install (_VirtualBox Extension Pack_)[https://www.virtualbox.org/wiki/Downloads], it can be installed manually on all OSs or via package manager on Linux OSs
+    - once installed, screen resolution should adjust automagically.
 - Reserve at least **2048 MB** of memory for the VM.
+- We also suggest to reserve some Video RAM to smooth out the user experience with the GUIs. This depends on your system availability, hence there is not a suggested size for it.
 - VM's **credentials** are:
    - _login_: **icub**.
    - _password_: **icub**.
@@ -41,7 +51,7 @@ $ git config --global push.default upstream
 ### Test your installation
 Set your namespace to prevent clash with other campuseros when connected to the same network:
 ```sh
-$ yarp namespace /your-github-username
+$ yarp namespace /<your-github-username>
 ```
 Launch the yarp name server for the first time
 ```sh
@@ -64,7 +74,7 @@ getting the outcome below :tada:
 ![animation](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/misc/output.gif)
 
 ## Problems?
-Should you experience any problem, don't hesitate to contact us by posting to our 👋 [**Q&A** system](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues/1) (forum-like service) or through our 🗣 [**Slack** channel](https://easy-peasy-robotics.slack.com) (chat-like service).
+Should you experience any problem, don't hesitate to contact us by posting to our 👋 [**Q&A** system](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues/1).
 
 ## Gear up
 In view of attending the course, there might be still some time you want to exploit to gear up, especially if you feel you can improve your pace by taking some refresher training.
