@@ -22,9 +22,9 @@ Please, **bring your own laptop** 💻 and install the **Virtual Machine** we pr
 ### Download our Virtual Machine
 We have made available an **Ubuntu 16.04** VM 💾.
 
-- Download and install
-  - [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html)
+- Download and install _either one_ of the following two virtualization software
   - [**VirtualBox**](https://www.virtualbox.org/)
+  - [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html)
 - Download our **VM** from [**Figshare**](https://figshare.com/s/c6e2c6e7a2d1e3206309).
 - Import the VM with either
   - **VMWare Player**, during import process
