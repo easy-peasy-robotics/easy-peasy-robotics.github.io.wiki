@@ -32,7 +32,7 @@ We have made available a **Ubuntu 16.04** VM 💾
     - you may be asked to install _VMWare Tools_, click **yes**
     - once installed, you may need to adjust the VM screen resolution;
   - **VirtualBox**, during import process
-    - you may be asked to install (_VirtualBox Extension Pack_)[https://www.virtualbox.org/wiki/Downloads], it can be installed manually on all OSs or via package manager on Linux OSs
+    - you may be asked to install [_VirtualBox Extension Pack_](https://www.virtualbox.org/wiki/Downloads), it can be installed manually on all OSs or via package manager on Linux OSs
     - once installed, screen resolution should adjust automagically.
 - Reserve at least **2048 MB** of memory for the VM.
 - We also suggest reserving some Video RAM to smooth out the user experience with the GUIs. This depends on your system availability, hence there is not a suggested size for it.
