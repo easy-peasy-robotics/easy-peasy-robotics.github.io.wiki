@@ -34,8 +34,22 @@ We have made available a **Ubuntu 16.04** VM 💾
   - **VirtualBox**, during import process
     - you may be asked to install [_VirtualBox Extension Pack_](https://www.virtualbox.org/wiki/Downloads), it can be installed manually on all OSs or via package manager on Linux OSs
     - once installed, screen resolution should adjust _automagically_.
+  - **Parallels on OSX**, if you truly madly and deeply need to use the VM on OSX you will need to do a few things. Currently, conversion directly from ova/ovf is not supported by Parallels Desktop, one needs then to:
+  Download the [**ovftool**](https://code.vmware.com/tool/ovf/4.1.0) from `VMWare` official site and install it on your mac. Once you have it installed run the following command on the **Terminal**
+
+    ```
+    /Applications/VMware\ OVF\ Tool/ovftool --lax VM_NAME.ova VM_EPR.vmx
+    ```
+    **NOTE** You need to specify the exact path to `.ova file` instead of `VM_NAME.ova`. The best way is to simply     Drag'n'Drop the ova file in the Terminal window after --lax (leaving a space between --lax /path). 
+
+    Open **Parallels Desktop** (in the Applications folder) and choose **File** > **Open**.
+    Select the `.vmx` file you want to `import`, then click **Open**. 
+
+    **See? easy peasy** 😉 
+
 - Reserve at least **2048 MB** of memory for the VM.
 - We also suggest you reserve some Video RAM to smooth out your UX with GUIs. This depends on your system availability, hence there is no recommended size for it.
+
 - VM's **credentials** are:
    - _login_: **icub**.
    - _password_: **icub**.
