@@ -15,10 +15,10 @@ The demo shall showcase the following capabilities:
 
 ## Team Leaders
 Teams have to appoint one of their members as **Team leader**.
+- :construction_worker: Team leaders have to **coordinate the team tasks** with the help of their assistants.
+- :chart_with_upwards_trend: They have to **present the demo** at the end of the second day, with a brief talk, on behalf of the team.
 - :sparkles: Team leaders are also _GitHub team maintainers_ with these [**permissions**](https://help.github.com/articles/giving-team-maintainer-permissions-to-an-organization-member).
 In particular, they will start the activities by [adding their members to the team](https://help.github.com/articles/adding-organization-members-to-a-team).
-- :construction_worker: They have to **coordinate the team tasks** with the help of their assistants.
-- :chart_with_upwards_trend: They have to **present the demo** at the end of the second day, with a brief talk, on behalf of the team.
 
 ## Teams & Repositories
 Each team has _write access_ to its own **private** repository :lock: (no way to steal competitors' technology then :smirk:):
