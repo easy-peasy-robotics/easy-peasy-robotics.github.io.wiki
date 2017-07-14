@@ -26,6 +26,7 @@ We have made available a **Ubuntu 16.04** VM 💾
   - [**VirtualBox**](https://www.virtualbox.org/)
   - [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html)
 - Download our **VM** from [**Figshare**](https://figshare.com/s/c6e2c6e7a2d1e3206309).
+  - The VM is archived within **multiple ZIP files**. Use your preferred tool to unpack the VM like, e.g., _7zip_ or _p7zip_.
 - Import the VM with either
   - **VMWare Player**, during import process
     - you may be asked to _relax_ some constraints on the _OVA/OVF_ format, click **retry**
