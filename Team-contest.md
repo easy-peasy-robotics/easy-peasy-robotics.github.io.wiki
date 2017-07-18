@@ -10,7 +10,7 @@ You will be working in **teams of up to 5 members** that will compete to win the
 The demo shall showcase the following capabilities:
 - The robot **detects the closest object** using the stereo disparity provided by [SFM](http://robotology.github.io/stereo-vision/doxygen/doc/html/group__SFM.html).
 - Relying on color histograms, the robot can **recognize the content of the segmented blobs** discriminating different objects (human hand, toys...).
-- The robot **performs continuous tracking** of one specific object while it is moved around in the space, possibly verging correctly toward the target (binocular tracking).
+- The robot **performs continuous tracking** of one specific object that will be moved around in the space, possibly verging correctly toward the target (binocular tracking).
 - Optionally, as response to external stimuli, the robot can also express its internal state by **uttering distinct sentences** using [iSpeak](http://robotology.github.io/speech/doxygen/doc/html/group__iSpeak.html) and/or **producing distinct head movements** (e.g. nodding/shaking). 
 
 ## Team Leaders
