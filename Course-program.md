@@ -34,8 +34,8 @@ In this lesson plus hands-on, you will learn how to control the robotic head wit
 
 | | |
 | :---: | :---: | 
-| 14:00 — 15:00 | [`slides`]() _undisclosed_ |
-| 15:00 — 17:00 | [`assignment`]() _undisclosed_ |
+| 14:00 — 15:30 | [`slides`]() _undisclosed_ |
+| 15:30 — 17:00 | [`assignment`]() _undisclosed_ |
 
 ### Basic Computer Vision
 Given you now know how to cope with the **action**, **perception** kicks in as the other side of the story. Therefore, to close the loop with the action, robots need to sense the world and gauge a large amount of information acquired from the surrounding.
