@@ -8,10 +8,10 @@ You will be working in **teams of up to 5 members** that will compete to win the
 
 ## Demo Requirements
 The demo shall showcase the following capabilities:
-- The robot **perceives the hand of the human partner** using the stereo disparity provided by [SFM](http://robotology.github.io/stereo-vision/doxygen/doc/html/group__SFM.html).
-- The robot **performs continuous tracking** while the hand moves in the space, possibly verging correctly toward the target (binocular tracking).
-- When the hand is stationary, the robot **recognizes two specific gestures** performed by the hand.
-- As a response to the gestures, the robot is required to **utter two distinct sentences** using [iSpeak](http://robotology.github.io/speech/doxygen/doc/html/group__iSpeak.html) and/or **produce two distinct head movements** (e.g. nodding/shaking). 
+- The robot **detects the closest object** using the stereo disparity provided by [SFM](http://robotology.github.io/stereo-vision/doxygen/doc/html/group__SFM.html).
+- Relying on color histograms, the robot can **recognize the content of the segmented blobs** distinguishing among different objects (human hand, toys...).
+- The robot **performs continuous tracking** of one specific object while it is moved around in the space, possibly verging correctly toward the target (binocular tracking).
+- Optionally, as response to external stimuli, the robot can also express its internal state by **uttering distinct sentences** using [iSpeak](http://robotology.github.io/speech/doxygen/doc/html/group__iSpeak.html) and/or **producing distinct head movements** (e.g. nodding/shaking). 
 
 ## Team Leaders
 Teams have to appoint one of their members as **Team leader**.
