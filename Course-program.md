@@ -24,8 +24,8 @@ Through hands-on sessions, you will learn how to make code snippets run as threa
 | | |
 | :---: | :---: | 
 | 10:15 — 11:30 | [`slides`]() _undisclosed_ |
-| | [`tutorial`](https://github.com/vvv-school/tutorial_yarp-basics) _undisclosed_ |
-| 11:30 — 13:00 | [`assignment`]() _undisclosed_ |
+| | [`tutorial_yarp-basics`](https://github.com/vvv-school/tutorial_yarp-basics) |
+| 11:30 — 13:00 | [`assignment_yarp-find-rgb`](https://github.com/vvv-school/assignment_yarp-find-rgb) |
 
 ### Basic PID Control
 **Controlling the motors** in different modalities is a necessary part to let our robot undertake the correct **action** in response to the cues received from the world. Among all the huge number of control tools engineers have, the **PID controller** is undoubtedly one of the **simplest** and at the same time **most effective** solution. Further, the PID is so **ubiquitous** in our life — it can control nearly everything, up to a given extent 😏 — that knowing how it works will certainly turn out to be a **resource** you will be happy to own.   
@@ -35,7 +35,7 @@ In this lesson plus hands-on, you will learn how to control the robotic head wit
 | | |
 | :---: | :---: | 
 | 14:00 — 15:30 | [`slides`]() _undisclosed_ |
-| 15:30 — 17:00 | [`assignment`]() _undisclosed_ |
+| 15:30 — 17:00 | [`assignment_control-pid`](https://github/vvv-school/assignment_control-pid) |
 
 ### Basic Computer Vision
 Given you now know how to cope with the **action**, **perception** kicks in as the other side of the story. Therefore, to close the loop with the action, robots need to sense the world and gauge a large amount of information acquired from the surrounding.
@@ -47,8 +47,9 @@ Additionally, we will briefly explain **image recognition** using traditional co
 | | |
 | :---: | :---: | 
 | 17:00 — 18:30 | [`slides`]() _undisclosed_ |
-| | [`tutorial`]() _undisclosed_ |
-| 18:30 — 20:00 | [`assignment`]() _undisclosed_ |
+| | [`tutorial_yarp-opencv`](https://github.com/vvv-school/tutorial_yarp-opencv) |
+| | [`tutorial_yarp-find-wally`](https://github.com/vvv-school/tutorial_yarp-find-wally) |
+| 18:30 — 20:00 | [`assignment_closest-blob`](https://github.com/vvv-school/assignment_closest-blob) |
 
 ## Day 2
 
