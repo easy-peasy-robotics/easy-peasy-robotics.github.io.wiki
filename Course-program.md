@@ -35,7 +35,7 @@ In this lesson plus hands-on, you will learn how to control the robotic head wit
 | | |
 | :---: | :---: | 
 | 14:00 — 15:30 | [`slides`]() _undisclosed_ |
-| 15:30 — 17:00 | [`assignment_control-pid`](https://github/vvv-school/assignment_control-pid) |
+| 15:30 — 17:00 | [`assignment_control-pid`](https://github.com/vvv-school/assignment_control-pid) |
 
 ### Basic Computer Vision
 Given you now know how to cope with the **action**, **perception** kicks in as the other side of the story. Therefore, to close the loop with the action, robots need to sense the world and gauge a large amount of information acquired from the surrounding.
@@ -48,7 +48,7 @@ Additionally, we will briefly explain **image recognition** using traditional co
 | :---: | :---: | 
 | 17:00 — 18:30 | [`slides`]() _undisclosed_ |
 | | [`tutorial_yarp-opencv`](https://github.com/vvv-school/tutorial_yarp-opencv) |
-| | [`tutorial_yarp-find-wally`](https://github.com/vvv-school/tutorial_yarp-find-wally) |
+| | [`tutorial_find-wally`](https://github.com/vvv-school/tutorial_find-wally) |
 | 18:30 — 20:00 | [`assignment_closest-blob`](https://github.com/vvv-school/assignment_closest-blob) |
 
 ## Day 2
