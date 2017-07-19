@@ -24,7 +24,7 @@ Through hands-on sessions, you will learn how to make code snippets run as threa
 | | |
 | :---: | :---: | 
 | 10:15 — 11:30 | [`slides`]() _undisclosed_ |
-| | [`tutorial`]() _undisclosed_ |
+| | [`tutorial`](https://github.com/vvv-school/tutorial_yarp-basics) _undisclosed_ |
 | 11:30 — 13:00 | [`assignment`]() _undisclosed_ |
 
 ### Basic PID Control
