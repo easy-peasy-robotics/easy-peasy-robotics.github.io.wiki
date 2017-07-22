@@ -24,7 +24,9 @@ Each team has _write access_ to its own **private** repository :lock: (no way to
 
 | :busts_in_silhouette: Teams | :computer: Repos |
 | :---: | :---: |
-| [@cpi17-team-xxx](https://github.com/orgs/easy-peasy-robotics/teams/cpi17-team-xxx) | [cpi17-demo-team-xxx](https://github.com/easy-peasy-robotics/cpi17-demo-team-xxx) |
+| [@cpi17-team-dinieses](https://github.com/orgs/easy-peasy-robotics/teams/cpi17-team-dinieses) | [cpi17-team-dinieses](https://github.com/easy-peasy-robotics/cpi17-team-dinieses) |
+| [@cpi17-team-argonauti](https://github.com/orgs/easy-peasy-robotics/teams/cpi17-team-argonauti) | [cpi17-team-argonauti](https://github.com/easy-peasy-robotics/cpi17-team-argonauti) |
+| [@cpi17-team-buCi](https://github.com/orgs/easy-peasy-robotics/teams/cpi17-team-buCi) | [cpi17-team-buCi](https://github.com/easy-peasy-robotics/cpi17-team-buCi) |
 
 :warning: Please, use your team repository to collect the whole amount of work you are going to produce in terms of _code_, _documentation_, _issues_, _wiki_, _diagrams_, _discussions_, _website front-end_...
 
