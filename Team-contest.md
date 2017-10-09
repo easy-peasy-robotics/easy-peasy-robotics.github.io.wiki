@@ -24,8 +24,6 @@ Each team has _write access_ to its own **private** repository :lock: (no way to
 
 :warning: Please, use your team repository to collect the whole amount of work you are going to produce in terms of _code_, _documentation_, _issues_, _wiki_, _diagrams_, _discussions_, _website front-end_...
 
-At the end of the contest, the repositories will be made public 🔓:globe_with_meridians:
-
 ## Booking system
 We made available a [**poll**](https://doodle.com/poll/763gdfwbn4fvf4wh) where teams can book time slots to test their code on the 🤖
 
