@@ -12,7 +12,7 @@
 All these info will help us find you on GitHub even if your _fancy username_ won't give enough hints 😄.
 
 ## Join our Course
-Once you have a GitHub account, ask us to **join the team** opening a ticket :memo: at our [**Q&A** system](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues/1).
+Once you have a GitHub account, ask us to **join the team** opening a ticket :memo: at our [**Q&A** system](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues).
 
 Furthermore, make sure that you are also registered on our [**Slack** channel](https://easy-peasy-robotics.slack.com) where we can chat together 🗣
 
@@ -64,7 +64,7 @@ $ git config --global push.default upstream
 ```
 
 ### Test your installation
-Set your namespace to prevent a clash with other campuseros when connected to the same network:
+Set your namespace to prevent a clash with other participants when connected to the same network:
 ```sh
 $ yarp namespace /<your-github-username>
 ```
@@ -89,7 +89,7 @@ getting the outcome below :tada:
 ![animation](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/misc/output.gif)
 
 ## Problems?
-Should you experience any problem, don't hesitate to contact us by posting to our 👋 [**Q&A** system](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues/1) (forum-like service) or through our 🗣 [**Slack** channel](https://easy-peasy-robotics.slack.com) (chat-like service).
+Should you experience any problem, don't hesitate to contact us by posting to our 👋 [**Q&A** system](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues) (forum-like service) or through our 🗣 [**Slack** channel](https://easy-peasy-robotics.slack.com) (chat-like service).
 
 ## Gear up
 In view of attending the course, there might be still some time you want to exploit to gear up, especially if you feel you can improve your pace by taking some refresher training.
@@ -104,5 +104,5 @@ In view of attending the course, there might be still some time you want to expl
 - [Hello World in GitHub](https://guides.github.com/activities/hello-world).
 
 #### A.O.B.
-- How to trim (survive) [GitHub notifications](https://help.github.com/articles/managing-notifications) 🔔. Disabling them all is not an option 😏 In short, you can subscribe/unsubscribe to conversations in multiple ways, the most relevant being [per **repository**](https://help.github.com/articles/unwatching-repositories) or [per **issue**](https://help.github.com/articles/unsubscribing-from-conversations).
+- How to trim (survive) [GitHub notifications](https://help.github.com/articles/managing-notifications) 🔔. Disabling them all is not an option 😏. In short, you can subscribe/unsubscribe to conversations in multiple ways, the most relevant being [per **repository**](https://help.github.com/articles/unwatching-repositories) or [per **issue**](https://help.github.com/articles/unsubscribing-from-conversations).
 - We have also an active community on [![iCub Research](http://ssl.gstatic.com/images/icons/gplus-32.png)](https://plus.google.com/u/0/communities/116897884020660435466?prsrc=3) you might want to subscribe to 😛.
