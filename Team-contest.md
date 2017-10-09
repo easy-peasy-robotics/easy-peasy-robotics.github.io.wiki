@@ -22,12 +22,6 @@ In particular, they will start the activities by [adding their members to the te
 ## Teams & Repositories
 Each team has _write access_ to its own **private** repository :lock: (no way to steal competitors' technology then :smirk:):
 
-| :busts_in_silhouette: Teams | :computer: Repos |
-| :---: | :---: |
-| [@cpi17-team-dinieses](https://github.com/orgs/easy-peasy-robotics/teams/cpi17-team-dinieses) | [cpi17-demo-dinieses](https://github.com/easy-peasy-robotics/cpi17-demo-dinieses) |
-| [@cpi17-team-argonauti](https://github.com/orgs/easy-peasy-robotics/teams/cpi17-team-argonauti) | [cpi17-demo-argonauti](https://github.com/easy-peasy-robotics/cpi17-demo-argonauti) |
-| [@cpi17-team-buCi](https://github.com/orgs/easy-peasy-robotics/teams/cpi17-team-buCi) | [cpi17-demo-buCi](https://github.com/easy-peasy-robotics/cpi17-demo-buCi) |
-
 :warning: Please, use your team repository to collect the whole amount of work you are going to produce in terms of _code_, _documentation_, _issues_, _wiki_, _diagrams_, _discussions_, _website front-end_...
 
 At the end of the contest, the repositories will be made public 🔓:globe_with_meridians:
@@ -38,6 +32,6 @@ We made available a [**poll**](https://doodle.com/poll/763gdfwbn4fvf4wh) where t
 ## Evaluation Criteria
 In descending priority order:
 
-1. How **the 🤖 behaves** (e.g. efficiency, stability, robustness) on the whole in response to [**@easy-peasy-robotics/cpi17-mentors**](https://github.com/orgs/easy-peasy-robotics/teams/cpi17-mentors)' inputs.
+1. How **the 🤖 behaves** (e.g. efficiency, stability, robustness) on the whole in response to mentors' inputs.
 1. How the repository is organized in terms of **code** and **documentation**.
-1. Possibly, [**@easy-peasy-robotics/cpi17-mentors**](https://github.com/orgs/easy-peasy-robotics/teams/cpi17-mentors) will [**review your team's code**](https://help.github.com/articles/about-pull-request-reviews).
+1. Possibly, mentors will [**review your team's code**](https://help.github.com/articles/about-pull-request-reviews).
