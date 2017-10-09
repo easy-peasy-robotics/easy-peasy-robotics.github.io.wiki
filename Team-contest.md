@@ -1,4 +1,4 @@
-Dear [**@easy-peasy-robotics/cpi17-campuseros**](https://github.com/orgs/easy-peasy-robotics/teams/cpi17-campuseros), after one day of hard work :muscle: you reached the final frontier :boom::star2:
+Dear participants, after one day of hard work :muscle: you reached the final frontier :boom::star2:
 
 As a final task, we would like you to develop a **complete demo to run on the robot** that requires reusing all the components you have studied during this intensive crash course, regarding **YARP**, **PID Control**, **Computer Vision**.
 
