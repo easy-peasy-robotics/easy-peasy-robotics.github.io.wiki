@@ -51,8 +51,11 @@ We have made available a **Ubuntu** VM 💾
 - We also suggest you reserve some Video RAM to smooth out your UX with GUIs. This depends on your system availability, hence there is no recommended size for it.
 
 - VM's **credentials** are:
-   - _login_: **icub**.
-   - _password_: **icub**.
+
+   | login | password |
+   | :---: | :---: |
+   | **icub** | **icub** |
+
 - Let's configure [**git**](https://git-scm.com) on your machine. If you have already performed the following steps, you can jump over:
 ```sh
 $ git config --global user.name "[firstname lastname]"
@@ -88,7 +91,7 @@ getting the outcome below :tada:
 ![animation](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/misc/output.gif)
 
 ## Problems?
-Should you experience any problem, don't hesitate to contact us by posting to our 👋 [**Q&A** system](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues) (forum-like service) or through our 🗣 [**Slack** channel](https://easy-peasy-robotics.slack.com) (chat-like service).
+🤔 Should you experience any problem, don't hesitate to contact us by posting to our 👋 [**Q&A** system](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues) (forum-like service) or through our 🗣 [**Slack** channel](https://easy-peasy-robotics.slack.com) (chat-like service).
 
 ## Gear up
 In view of attending the course, there might be still some time you want to exploit to gear up, especially if you feel you can improve your pace by taking some refresher training.
