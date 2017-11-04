@@ -22,22 +22,21 @@ Please, **bring your own laptop** 💻 and install the **Virtual Machine** we pr
 ### Download our Virtual Machine
 We have made available a **Ubuntu** VM 💾
 
-- Download and install _either one_ of the following two virtualization software
-  - [**VirtualBox**](https://www.virtualbox.org/)
+- Download and install _either one_ of the following two virtualization software:
+  - [**VirtualBox**](https://www.virtualbox.org)
   - [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html)
 - Download our **VM** from [**Figshare**](https://figshare.com/s/c6e2c6e7a2d1e3206309).
   - The VM is archived within **multiple ZIP files**. Use your preferred tool to unpack the VM like, e.g., [_7zip_](http://www.7-zip.org/download.html).
-- Import the VM with either
-  - **VMWare Player**, during import process
-    - you may be asked to _relax_ some constraints on the _OVA/OVF_ format, click **retry**
-    - you may be asked to install _VMWare Tools_, click **yes**
+- Import the VM with either:
+  - **VMWare Player**, during import process:
+    - you may be asked to _relax_ some constraints on the _OVA/OVF_ format, click **retry**;
+    - you may be asked to install _VMWare Tools_, click **yes**;
     - once installed, you may need to adjust the VM screen resolution;
-  - **VirtualBox**, during import process
-    - you may be asked to install [_VirtualBox Extension Pack_](https://www.virtualbox.org/wiki/Downloads), it can be installed manually on all OSs or via package manager on Linux OSs
-    - once installed, screen resolution should adjust _automagically_.
+  - **VirtualBox**, during import process:
+    - you may be asked to install [_VirtualBox Extension Pack_](https://www.virtualbox.org/wiki/Downloads), it can be installed manually on all OSs or via package manager on Linux OSs;
+    - once installed, screen resolution should adjust _automagically_;
   - **Parallels on OSX**, if you truly madly and deeply need to use the VM on OSX you will need to do a few things. Currently, conversion directly from ova/ovf is not supported by Parallels Desktop, one needs then to:
-  Download the [**ovftool**](https://code.vmware.com/tool/ovf/4.1.0) from `VMWare` official site and install it on your mac. Once you have it installed run the following command on the **Terminal**
-
+  Download the [**ovftool**](https://code.vmware.com/tool/ovf/4.1.0) from `VMWare` official site and install it on your mac. Once you have it installed, run the following command on the **Terminal**:
     ```
     /Applications/VMware\ OVF\ Tool/ovftool --lax VM_NAME.ova VM_EPR.vmx
     ```
