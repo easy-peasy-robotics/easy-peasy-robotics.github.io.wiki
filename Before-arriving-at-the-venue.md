@@ -20,7 +20,7 @@ Furthermore, make sure that you are also registered on our [**Slack** channel](h
 Please, **bring your own laptop** 💻 and install the **Virtual Machine** we prepared for the course.
 
 ### Download our Virtual Machine
-We have made available a **Ubuntu 16.04** VM 💾
+We have made available a **Ubuntu** VM 💾
 
 - Download and install _either one_ of the following two virtualization software
   - [**VirtualBox**](https://www.virtualbox.org/)
