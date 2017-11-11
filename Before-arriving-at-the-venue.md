@@ -40,7 +40,7 @@ We have made available a **Ubuntu** VM 💾
     ```
     /Applications/VMware\ OVF\ Tool/ovftool --lax VM_NAME.ova VM_EPR.vmx
     ```
-    **NOTE** You need to specify the exact path to `.ova file` instead of `VM_NAME.ova`. The best way is to simply     Drag'n'Drop the ova file in the Terminal window after --lax (leaving a space between --lax /path). 
+    **NOTE** You need to specify the exact path to `.ova file` instead of `VM_NAME.ova`. The best way is to simply     Drag'n'Drop the _OVA_ file in the Terminal window after --lax (leaving a space between --lax /path). 
 
     Open **Parallels Desktop** (in the Applications folder) and choose **File** > **Open**.
     Select the `.vmx` file you want to `import`, then click **Open**. 
