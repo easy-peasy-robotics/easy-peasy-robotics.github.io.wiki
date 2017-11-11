@@ -35,7 +35,7 @@ We have made available a **Ubuntu** VM 💾
     - you may be asked to _relax_ some constraints on the _OVA/OVF_ format, click **retry**;
     - you may be asked to install _VMWare Tools_, click **yes**;
     - once installed, you may need to adjust the VM screen resolution;
-  - [**Parallels on OSX**](https://www.parallels.com/it/products/desktop), if you truly madly and deeply need to use the VM on OSX you will need to do a few things. Currently, conversion directly from ova/ovf is not supported by Parallels Desktop, one needs then to:
+  - [**Parallels on OSX**](https://www.parallels.com/it/products/desktop), if you truly madly and deeply need to use the VM on OSX you will need to do a few things. Currently, conversion directly from _OVA/OVF_ is not supported by Parallels Desktop, one needs then to:
   Download the [**ovftool**](https://code.vmware.com/tool/ovf/4.1.0) from `VMWare` official site and install it on your mac. Once you have it installed, run the following command on the **Terminal**:
     ```
     /Applications/VMware\ OVF\ Tool/ovftool --lax VM_NAME.ova VM_EPR.vmx
