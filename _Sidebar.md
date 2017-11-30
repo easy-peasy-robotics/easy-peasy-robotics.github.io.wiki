@@ -4,5 +4,5 @@
 ### Team contest
 - :busts_in_silhouette: [**Team contest**](Team-contest)
 ### Services
-- 🤖 [**Booking the robot**](https://doodle.com/poll/763gdfwbn4fvf4wh)
+- 🤖 [**Booking the robot**](https://doodle.com/poll/p5bfuttidyba586u)
 
