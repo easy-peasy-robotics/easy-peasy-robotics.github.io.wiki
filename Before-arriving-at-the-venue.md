@@ -58,8 +58,8 @@ We have made available a **Ubuntu** VM 💾
 
 - Let's configure [**git**](https://git-scm.com) on your machine. If you have already performed the following steps, you can jump over:
 ```sh
-$ git config --global user.name "[firstname lastname]"
-$ git config --global user.email "[valid email]"
+$ git config --global user.name "firstname lastname"
+$ git config --global user.email "valid email"
 $ git config --global color.pager true
 $ git config --global color.ui auto
 $ git config --global push.default upstream
