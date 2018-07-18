@@ -25,7 +25,7 @@ We have made available a **Ubuntu VM** 📀
 - Download and install _either one_ of the following two virtualization software:
   - [**VirtualBox**](https://www.virtualbox.org) (free)
   - [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html) (available with educational discount)
-- Download our **VM** from [**Figshare**](https://figshare.com/s/c6e2c6e7a2d1e3206309).
+- Download our **VM** from [**Figshare**](https://figshare.com/s/4a49ce774081aa82bc77).
   - The VM is archived within **multiple ZIP files**. Use your preferred tool to unpack the VM like, e.g., [_7zip_](http://www.7-zip.org/download.html).
 - Import the VM with either:
   - **VirtualBox**, during import process:
