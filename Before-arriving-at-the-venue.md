@@ -104,6 +104,7 @@ In view of attending the course, there might be still some time you want to expl
 - [Interactive Git Cheat Sheet](http://ndpsoftware.com/git-cheatsheet.html).
 - [The complete guide to Git](https://git-scm.com/doc).
 - [Hello World in GitHub](https://guides.github.com/activities/hello-world).
+- [Git and GitHub learning resources](https://help.github.com/articles/git-and-github-learning-resources).
 - [GitHub Learning Lab](https://lab.github.com).
 
 #### A.O.B.
