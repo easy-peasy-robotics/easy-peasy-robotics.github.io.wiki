@@ -90,7 +90,7 @@ getting the outcome below :tada:
 
 ![animation](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/misc/output.gif)
 
-If compilation fails, it is likely that the branch `tutorial_cartesian-interface/master` has received commits more recent than the versions of `yarp` and `icub-main` shipped with the VM. To get around this, try to compile one of the available `vvv{yy}` tags instead, in descending order. For example, run `git tag` to query for existing tags and then pick up that corresponding to the latest year:
+:x: If compilation fails, it is likely that the branch `tutorial_cartesian-interface/master` has received commits more recent than the versions of `yarp` and `icub-main` shipped with the VM. To get around this, try to compile one of the available `vvv{yy}` tags instead, in descending order. For example, run `git tag` to query for existing tags and then pick up that corresponding to the latest year:
 ```sh
 $ cd tutorial_cartesian-interface/smoke-test
 $ git tag
