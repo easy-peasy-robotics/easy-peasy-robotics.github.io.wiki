@@ -100,17 +100,21 @@ You should get the outcome below 🎉
 ## Gear up
 In view of attending the course, there might be still some time you want to exploit to gear up, especially if you feel you can improve your pace by taking some refresher training.
 
-- [Ubuntu: Master the command line](http://ryanstutorials.net/linuxtutorial/commandline.php).
-- [Tutorial on C++](http://www.cplusplus.com/doc/tutorial).
-- [Guidelines to maintain better code](https://bettercodehub.com).
-- [Learning Git](http://learngitbranching.js.org).
-- [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf).
-- [Interactive Git Cheat Sheet](http://ndpsoftware.com/git-cheatsheet.html).
-- [The complete guide to Git](https://git-scm.com/doc).
-- [Hello World in GitHub](https://guides.github.com/activities/hello-world).
-- [Git and GitHub learning resources](https://help.github.com/articles/git-and-github-learning-resources).
-- [GitHub Learning Lab](https://lab.github.com).
+- [Ubuntu: Master the command line](http://ryanstutorials.net/linuxtutorial/commandline.php)
+- [CMake](https://cgold.readthedocs.io/en/latest/overview.html)
+- [CMake Hello World](https://coderefinery.github.io/cmake/03-hello-world-cmake)
+- [C++ Tutorials I](http://www.cplusplus.com/doc/tutorial)
+- [C++ Tutorials II](https://www.learn-cpp.org)
+- [C++ Building System](https://github.com/green7ea/cpp-compilation)
+- [Guidelines to maintain better code](https://bettercodehub.com)
+- [Learning Git](http://learngitbranching.js.org)
+- [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf)
+- [Interactive Git Cheat Sheet](http://ndpsoftware.com/git-cheatsheet.html)
+- [The complete guide to Git](https://git-scm.com/doc)
+- [Hello World in GitHub](https://guides.github.com/activities/hello-world)
+- [Git and GitHub learning resources](https://help.github.com/articles/git-and-github-learning-resources)
+- [GitHub Learning Lab](https://lab.github.com)
 
 #### A.O.B.
 - How to trim (survive) [GitHub notifications](https://help.github.com/articles/managing-notifications) 🔔. Disabling them all is not an option 😏. In short, you can subscribe/unsubscribe to conversations in multiple ways, the most relevant being [per **repository**](https://help.github.com/articles/unwatching-repositories) or [per **issue**](https://help.github.com/articles/unsubscribing-from-conversations).
-- [![Join the community on Spectrum](https://withspectrum.github.io/badge/badge.svg)](https://spectrum.chat/icub)
+- [![Community](https://img.shields.io/badge/Join-Robotology_Community-blue?style=plastic&logo=github)](https://github.com/robotology/community)
