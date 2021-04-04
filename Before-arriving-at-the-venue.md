@@ -90,9 +90,10 @@ $ git clone https://github.com/vvv-school/tutorial_cartesian-interface.git
 $ cd tutorial_cartesian-interface/smoke-test
 $ ./test.sh
 ```
-You should get the outcome below 🎉
 
-![animation](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/assets/output.gif)
+| You should get the outcome below 🎉 |
+| :---: |
+| ![](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/assets/output.gif) |
 
 ## Problems?
 🤔 Should you experience any problem, don't hesitate to contact us by posting to our 👋 [**Q&A** system](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues) (forum-like service) or through our 🗣 [**Slack** channel](https://easy-peasy-robotics.slack.com) (chat-like service).
