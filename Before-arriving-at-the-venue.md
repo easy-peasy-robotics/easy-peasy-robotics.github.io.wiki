@@ -9,92 +9,90 @@
    - _Bio_ (again not mandatory, but appreciated)
 
 ⚠️ **Make sure the email you provide is active**: GitHub will send you notifications 🔔.
-All these info will help us find you on GitHub even if your _fancy username_ won't give enough hints 😄.
+All this info will help us find you on GitHub even if your _fancy username_ won't give enough hints 😄.
 
 ## Join our Course
 Once you have a GitHub account, ask us to **join the team** opening a ticket :memo: at our [**Q&A** system](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues).
 
 ## Prepare your system
-Please, **bring your own laptop** 💻 and install the **Virtual Machine** we prepared for the course.
+Official guidelines for installing the software on different platforms can be browsed on our online [🌐 manual](https://icub-tech-iit.github.io/documentation/sw_installation).
 
-### Download our Virtual Machine
-We have made available a **Ubuntu VM** 📀
+⚠ However, we warmly recommend that you proceed with installing the [**docker image**](#-instructions-to-run-the-docker-image)
+we provide for the training (see below).
 
-- Download and install _either one_ of the following two virtualization software:
-  - [**VirtualBox**](https://www.virtualbox.org) (free)
-  - [**VMWare Player**](http://www.vmware.com/products/player/playerpro-evaluation.html) (available with educational discount)
-- Download our **VM** from [**Figshare**](https://figshare.com/s/4a49ce774081aa82bc77).
-  - The VM is archived within **multiple ZIP files**. Use your preferred tool to unpack the VM like, e.g., [_7zip_](http://www.7-zip.org/download.html).
-- Import the VM with either:
-  - **VirtualBox**, during import process:
-    - you may be asked to install [_VirtualBox Extension Pack_](https://www.virtualbox.org/wiki/Downloads), it can be installed manually on all OSs or via package manager on Linux OSs;
-    - once installed, screen resolution should adjust _automagically_;
-  - **VMWare Player**, during import process:
-    - you may be asked to _relax_ some constraints on the _OVA/OVF_ format, click **retry**;
-    - you may be asked to install _VMWare Tools_, click **yes**;
-    - once installed, you may need to adjust the VM screen resolution;
-  - [**Parallels on OSX**](https://www.parallels.com/it/products/desktop), if you truly madly and deeply need to use the VM on OSX you will need to do a few things. Currently, conversion directly from _OVA/OVF_ is not supported by Parallels Desktop, one needs then to:
-  Download the [**ovftool**](https://code.vmware.com/tool/ovf/4.1.0) from `VMWare` official site and install it on your mac. Once you have it installed, run the following command on the **Terminal**:
+This is methodologically relevant as we aim to maximize the effectiveness of training hours by focusing on the content
+of the course rather than spending time troubleshooting installation snags that may arise along the way.
+
+### 🐳 Instructions to run the Docker container locally
+To run the docker container, go through the following steps:
+1. Make sure that you have installed [Docker](https://www.docker.com) correctly for your platform.
+1. Pull the docker image:
+    ```console
+    $ docker pull ghcr.io/vvv-school/gitpod:latest
     ```
-    /Applications/VMware\ OVF\ Tool/ovftool --lax VM_NAME.ova VM_EPR.vmx
+1. Launch the container:
+    ```console
+    $ docker run -it -p 6080:6080 --user gitpod --name <container_name> ghcr.io/vvv-school/gitpod:latest
     ```
-    **NOTE** You need to specify the exact path to `.ova file` instead of `VM_NAME.ova`. The best way is to simply     Drag'n'Drop the _OVA_ file in the Terminal window after --lax (leaving a space between --lax /path). 
+1. From within the container shell, launch the following scripts:
+    ```console
+    $ init-icubcontrib-local.sh
+    $ start-vnc-session-local.sh
+    ```
+1. Open up the browser on your host and connect to **`localhost:6080`** to get to the workspace desktop GUI.
 
-    Open **Parallels Desktop** (in the Applications folder) and choose **File** > **Open**.
-    Select the `.vmx` file you want to `import`, then click **Open**. 
+#### ⚙ Stop the container
+Once done with the container, you can stop it in two different ways:
+- Log out from the container shell by pressing **CTRL+D**.
+- Stop the container:
+   ```console
+   $ docker stop <container_name>
+   ```
 
-    **See? easy peasy** 😉 
+#### ⚙ Restart the container
+- Restart the container:
+   ```console
+   $ docker start <container_name>
+   $ docker attach <container_name>
+   ```
 
-- Reserve at least **2048 MB** of memory for the VM.
-- We also suggest you reserve some Video RAM to smooth out your UX with GUIs. This depends on your system availability, hence there is no recommended size for it.
+#### ⚙ Remove a stopped container
+- Remove the container:
+   ```console
+   $ docker container rm <container_name>
+   ```
 
-- VM's **credentials** are:
+#### ⚙ List containers
+- List the containers status:
+   ```console
+   $ docker container ls -a
+   ```
 
-   | login | password |
-   | :---: | :---: |
-   | **icub** | **icub** |
+#### ⚙ Trim the docker image
+If you changed the docker container and want to make those changes permanent, you need to:
+1. Log out from the container shell by pressing **CTRL+D**.
+1. Commit the changes to a new image:
+    ```console
+    $ docker commit <container_name> <image_name>
+    ```
+ 
+### ☁ Instructions to run the Docker container on the web
+You may consider relying on the [Gitpod Cloud IDE](https://gitpod.io) as infrastructure to run the docker image on the cloud:
+- Use your GitHub credentials to sign up for Gitpod. You will have [**50 hours/month**](https://www.gitpod.io/pricing) free on public repositories.
+- Visit the [Gitpod Access Control](https://gitpod.io/access-control) and make sure that all GitHub options are ticked in.
+- Install the [Gitpod browser extension](https://www.gitpod.io/docs/browser-extension/#browser-extension).
+- Learn how to deal with [YARP-enabled Gitpod workspaces](https://github.com/robotology/community/discussions/459).
 
-- Let's configure [**git**](https://git-scm.com) on your machine. If you have already performed the following steps, you can jump over:
-```sh
-$ git config --global user.name "firstname lastname"
-$ git config --global user.email "valid email"
-$ git config --global color.pager true
-$ git config --global color.ui auto
-$ git config --global push.default upstream
-```
-
-### Test your installation
-Set your namespace to prevent a clash with other participants when connected to the same network:
-```sh
-$ yarp namespace /<your-github-username>
-```
-Launch the yarp name server for the first time
-```sh
-$ yarpserver --write
-```
-Open up a new console and run the first check:
-```sh
-$ yarp check
-```
-expecting as the final result the string: "***YARP seems okay!***".
-
-Proceed with a more complete demo:
+### ✔ Check your installation
+Test whether the following tutorial runs as expected:
 ```sh
 $ git clone https://github.com/vvv-school/tutorial_cartesian-interface.git
 $ cd tutorial_cartesian-interface/smoke-test
 $ ./test.sh
 ```
-getting the outcome below :tada:
+You should get the outcome below 🎉
 
-![animation](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/misc/output.gif)
-
-:x: If compilation fails, it is likely that the branch `tutorial_cartesian-interface/master` has received commits more recent than the versions of `yarp` and `icub-main` shipped with the VM. To get around this, try to compile one of the available `vvv{yy}` tags instead, in descending order. For example, run `git tag` to query for existing tags and then pick up that corresponding to the latest year:
-```sh
-$ cd tutorial_cartesian-interface/smoke-test
-$ git tag
-$ git checkout vvv18
-$ ./test.sh
-```
+![animation](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/assets/output.gif)
 
 ## Problems?
 🤔 Should you experience any problem, don't hesitate to contact us by posting to our 👋 [**Q&A** system](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues) (forum-like service) or through our 🗣 [**Slack** channel](https://easy-peasy-robotics.slack.com) (chat-like service).
