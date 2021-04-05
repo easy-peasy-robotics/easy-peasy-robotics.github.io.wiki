@@ -40,6 +40,9 @@ To run the docker container, go through the following steps:
     $ start-vnc-session-local.sh
     ```
 1. Open up the browser on your host and connect to **`localhost:6080`** to get to the workspace desktop GUI.
+    | You should get the outcome below 🎉 |
+    | :---: |
+    | <img src="https://github.com/icub-training/icub-training.github.io/blob/master/assets/docker-desktop-gui.png" width="600" height="-1"> |
 
 #### ⚙ Stop the container
 Once done with the container, you can stop it in two different ways:
