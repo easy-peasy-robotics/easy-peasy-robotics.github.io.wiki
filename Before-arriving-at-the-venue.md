@@ -50,27 +50,24 @@ Once done with the container, you can stop it in two different ways:
    ```
 
 #### ⚙ Restart the container
-- Restart the container:
-   ```console
-   $ docker start <container_name>
-   $ docker attach <container_name>
-   ```
+```console
+$ docker start <container_name>
+$ docker attach <container_name>
+```
 
 #### ⚙ Remove a stopped container
-- Remove the container:
-   ```console
-   $ docker container rm <container_name>
-   ```
+```console
+$ docker container rm <container_name>
+```
 
 #### ⚙ List containers
-- List the containers status:
-   ```console
-   $ docker container ls -a
-   ```
+```console
+$ docker container ls -a
+```
 
 #### ⚙ Trim the docker image
-If you changed the docker container and want to make those changes permanent, you need to:
-1. Log out from the container shell by pressing **CTRL+D**.
+To permanently apply to a new image the changes you made to the container, you need to:
+1. [Stop the container](#-stop-the-container).
 1. Commit the changes to a new image:
     ```console
     $ docker commit <container_name> <image_name>
