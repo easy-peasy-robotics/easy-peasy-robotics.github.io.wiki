@@ -25,7 +25,7 @@ of the course rather than spending time troubleshooting installation snags that 
 
 ### 🐳 Instructions to run the Docker container locally
 To run the docker container, go through the following steps:
-1. Make sure that you have installed [Docker](https://www.docker.com) correctly for your platform.
+1. Make sure that you have installed [Docker](https://docs.docker.com/get-docker) correctly for your platform.
 1. Pull the docker image:
     ```console
     $ docker pull ghcr.io/vvv-school/gitpod:latest
@@ -76,13 +76,6 @@ To permanently apply to a new image the changes you made to the container, you n
     $ docker commit <container_name> <image_name>
     ```
  
-### ☁ Instructions to run the Docker container on the web
-You may consider relying on the [Gitpod Cloud IDE](https://gitpod.io) as infrastructure to run the docker image on the cloud:
-- Use your GitHub credentials to sign up for Gitpod. You will have [**50 hours/month**](https://www.gitpod.io/pricing) free on public repositories.
-- Visit the [Gitpod Access Control](https://gitpod.io/access-control) and make sure that all GitHub options are ticked in.
-- Install the [Gitpod browser extension](https://www.gitpod.io/docs/browser-extension/#browser-extension).
-- Learn how to deal with [YARP-enabled Gitpod workspaces](https://github.com/robotology/community/discussions/459).
-
 ### ✔ Check your installation
 Test whether the following tutorial runs as expected:
 ```sh
@@ -94,6 +87,13 @@ $ ./test.sh
 | You should get the outcome below 🎉 |
 | :---: |
 | ![](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/assets/output.gif) |
+
+### ☁ Instructions to run the Docker container on the web
+You may consider relying on the [Gitpod Cloud IDE](https://gitpod.io) as infrastructure to run the docker image on the cloud:
+- Use your GitHub credentials to sign up for Gitpod. You will have [**50 hours/month**](https://www.gitpod.io/pricing) free on public repositories.
+- Visit the [Gitpod Access Control](https://gitpod.io/access-control) and make sure that all GitHub options are ticked in.
+- Install the [Gitpod browser extension](https://www.gitpod.io/docs/browser-extension/#browser-extension).
+- Learn how to deal with [YARP-enabled Gitpod workspaces](https://github.com/robotology/community/discussions/459).
 
 ## Problems?
 🤔 Should you experience any problem, don't hesitate to contact us by posting to our 👋 [**Q&A** system](https://github.com/easy-peasy-robotics/easy-peasy-robotics.github.io/issues).
