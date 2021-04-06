@@ -34,7 +34,7 @@ To run the docker container, go through the following steps:
     ```console
     $ docker run -it -p 6080:6080 --user gitpod --name <container_name> ghcr.io/vvv-school/gitpod:latest
     ```
-    where `<container_name>` is an optional placeholder that the user can specify to ease the later identification of the container.
+    where `<container_name>` is an optional id that the user can specify to ease the later identification of the container.
 1. From within the container shell, launch the following scripts:
     ```console
     $ init-icubcontrib-local.sh
