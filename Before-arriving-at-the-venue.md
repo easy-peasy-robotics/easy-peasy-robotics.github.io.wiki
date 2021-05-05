@@ -83,8 +83,8 @@ $ docker system prune -a
 ```
 
 ### 🔨 Troubleshooting docker
-- Stick to standard terminals when launching docker commands. We spotted problems when dealing with terminals opened up from within the Docker GUI in Windows.
-- If you lose the graphics interface from within the docker container, just start it over by launching again:
+- Stick to standard terminals (opened via `docker attach <container_name>` or via the terminal in VNC) when launching docker commands. We spotted problems when dealing with terminals opened up from within the Docker GUI in Windows.
+- If the graphics interface of the container stops somehow working, just start it over by launching again the following command:
     ```console
     $ start-vnc-session.sh
     ```
