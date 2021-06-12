@@ -28,17 +28,17 @@ To run the docker container, go through the following steps:
 1. Make sure that you have installed [Docker](https://docs.docker.com/get-docker) correctly for your platform.
 1. Pull the docker image:
     ```console
-    $ docker pull ghcr.io/vvv-school/gitpod:latest
+    docker pull ghcr.io/vvv-school/gitpod:latest
     ```
 1. Launch the container:
     ```console
-    $ docker run -it -p 6080:6080 --user gitpod --name <container_name> ghcr.io/vvv-school/gitpod:latest
+    docker run -it -p 6080:6080 --user gitpod --name <container_name> ghcr.io/vvv-school/gitpod:latest
     ```
     where `container_name` is an optional id that the user can specify to ease the later identification of the container.
 1. From within the container shell, launch the following scripts:
     ```console
-    $ init-icubcontrib-local.sh
-    $ start-vnc-session-local.sh
+    init-icubcontrib-local.sh
+    start-vnc-session-local.sh
     ```
 1. Open up the browser on your host and connect to **`localhost:6080`** to get to the workspace desktop GUI.
     | You should get the outcome below 🎉 |
@@ -50,23 +50,23 @@ Once done with the container, you can stop it in two different ways:
 - Log out from the container shell by pressing **CTRL+D**.
 - Stop the container:
    ```console
-   $ docker stop <container_name>
+   docker stop <container_name>
    ```
 
 #### ⚙ Restart the container
 ```console
-$ docker start <container_name>
-$ docker attach <container_name>
+docker start <container_name>
+docker attach <container_name>
 ```
 
 #### ⚙ Remove a stopped container
 ```console
-$ docker container rm <container_name>
+docker container rm <container_name>
 ```
 
 #### ⚙ List containers
 ```console
-$ docker container ls -a
+docker container ls -a
 ```
 
 #### ⚙ Trim the docker image
@@ -74,19 +74,19 @@ To permanently apply to a new image the changes you made to the container, you n
 1. [Stop the container](#-stop-the-container).
 1. Commit the changes to a new image:
     ```console
-    $ docker commit <container_name> <image_name>
+    docker commit <container_name> <image_name>
     ```
 
 #### ⚙ Clean up all resources
 ```console
-$ docker system prune -a
+docker system prune -a
 ```
 
 ### 🔨 Troubleshooting docker
 - Stick to standard terminals (opened via `docker attach <container_name>` or via the terminal in VNC) when launching docker commands. We spotted problems when dealing with terminals opened up from within the Docker GUI in Windows.
 - If the graphics interface of the container stops somehow working, just start it over by launching again the following command:
     ```console
-    $ start-vnc-session.sh
+    start-vnc-session.sh
     ```
 
 ## ✔ Check your installation
@@ -94,9 +94,9 @@ Test whether the following tutorial runs as expected.
 1. From the docker desktop GUI, open up a shell.
 1. Within the shell terminal, type in the following:
     ```sh
-    $ git clone https://github.com/vvv-school/tutorial_cartesian-interface.git
-    $ cd tutorial_cartesian-interface/smoke-test
-    $ ./test.sh
+    git clone https://github.com/vvv-school/tutorial_cartesian-interface.git
+    cd tutorial_cartesian-interface/smoke-test
+    ./test.sh
     ```
     ⚠ Copy-paste does not work from the host to the docker desktop GUI.
     To get around this, simply browse this web page from within the docker desktop straight away: this time, copy-paste will work!
